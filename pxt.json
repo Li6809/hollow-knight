@@ -1,0 +1,55 @@
+{
+    "name": "Hollow Knight",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "jump-extension": "github:laoyizun/pxt-jump#v1.0.4",
+        "arcade-premium-life": "github:jwunderl/arcade-premium-life#v0.2.1",
+        "Color Fading": "github:jwunderl/pxt-color#v0.2.3",
+        "Brower Events": "pub:79686-07069-19132-39533",
+        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2",
+        "分辨率翻倍插件": "pub:91674-65502-52154-64442"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "main.py"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "v2.0.57",
+        "tag": "v2.0.57",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/47c11829118fdfbdaeb496fd66401a18df7b226c",
+        "target": "2.0.63",
+        "pxt": "11.3.61",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj",
+    "palette": [
+        "#000000",
+        "#FFFFFF",
+        "#FF2121",
+        "#FF93C4",
+        "#FF8135",
+        "#FFF609",
+        "#249CA3",
+        "#78DC52",
+        "#586493",
+        "#87F2FF",
+        "#8E2EC4",
+        "#BFBFBF",
+        "#424242",
+        "#E5CDC4",
+        "#91463d",
+        "#000000"
+    ]
+}
